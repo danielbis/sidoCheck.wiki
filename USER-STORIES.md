@@ -1,10 +1,10 @@
 *AS A/AN **          I WANT TO                       **   SO THAT               **    PRIORITY               **   STATUS  **
 ----------------------------------------------------------------------------------------------------------------------------
-* AS A/AN:USER I WANT TO:Login/Sign up to my account            SO THAT:Schedule appointments      PRIORITY HIGH STATUS:DONE
-* AS A/AN:SHOP I WANT TO:Login/Sign up to my account            SO THAT: View my work load         PRIORITY HIGH STATUS:DONE
-* AS A/AN:SHOP I WANT TO: Log out of account                    SO THAT:  Log out                  PRIORITY HIGH STATUS:
-* AS A/AN:USER I WANT TO: Log out of account                    SO THAT:  Log out                  PRIORITY HIGH STATUS:
-* AS A/AN:SHOP EMPLOYEE I WANT TO: Schedule my working hours             SO THAT:  Users can choose from my available hours                 PRIORITY HIGH STATUS:
+* AS A/AN:USER I WANT TO:Login/Sign up to my account            SO THAT:Schedule appointments      PRIORITY HIGH STATUS:DONE(FEB 10 2018)
+* AS A/AN:SHOP I WANT TO:Login/Sign up to my account            SO THAT: View my work load         PRIORITY HIGH STATUS:DONE(FEB 10 2018)
+* AS A/AN:SHOP I WANT TO: Log out of account                    SO THAT:  Log out                  PRIORITY HIGH  STATUS DONE (FEB 15 2018)
+* AS A/AN:USER I WANT TO: Log out of account                    SO THAT:  Log out                  PRIORITY HIGH STATUS:DONE (FEB 15 2018)
+* AS A/AN:SHOP EMPLOYEE I WANT TO: Schedule my working hours             SO THAT:  Users can choose from my available hours                 PRIORITY HIGH STATUS:DONE (FEB 15 2018)
 * AS A/AN:SHOP I WANT TO: See workload for the day             SO THAT:  I can plan accordingly                PRIORITY HIGH STATUS:
 * AS A/AN:SHOP I WANT TO: Describe my shop on my page in a semi-structured way.That is I can fill in predefined fields,and also have room for free-text fields        SO THAT: My customers can get to know what services I offer
  PRIORITY HIGH STATUS:
