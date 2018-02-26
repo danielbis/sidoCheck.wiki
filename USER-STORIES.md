@@ -15,6 +15,7 @@
 * AS A/AN:USER I WANT TO:Be able to schedule my appointments on time     SO THAT:  I don't waste time in the shop               PRIORITY HIGH STATUS:
 * AS A/AN:SHOP I WANT TO:Be able to register my services         SO THAT:  I can reach a bigger customer base               PRIORITY HIGH STATUS:
 * AS A/AN:SHOP I WANT TO:Have some pictures of my work on my profile page         SO THAT:  Customers can see some of my work done               PRIORITY HIGH STATUS:
+ AS A/AN:USER I WANT TO:Be able to schedule appointments easily with a calendar format         SO THAT:  I can see all the available dates on in one page               PRIORITY HIGH STATUS:
 
 
 
