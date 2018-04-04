@@ -1,5 +1,8 @@
 *AS A/AN **          I WANT TO                       **   SO THAT               **    PRIORITY               **   STATUS  **
 ----------------------------------------------------------------------------------------------------------------------------
+**### MILESTONE 3**
+
+***
 * AS A/AN:USER I WANT TO:Login/Sign up to my account            SO THAT:Schedule appointments      PRIORITY HIGH STATUS:DONE(FEB 10 2018)
 
 * AS A/AN:SHOP I WANT TO:Login/Sign up to my account            SO THAT: View my work load         PRIORITY HIGH STATUS:DONE(FEB 10 2018)
