@@ -22,6 +22,9 @@
  
 
 **### MILESTONE 4**
+
+***
+
 * AS A/AN:USER I WANT TO: Be able to browse appointments available on different days using a friendly interface    SO THAT:  I can plan my visit ahead.               PRIORITY HIGH STATUS: DONE (MARCH 13 2018)
 
 * AS A/AN:USER I WANT TO: Be able to choose a particular service from my preferred employee  SO THAT:  I can make sure it's the service I want               PRIORITY HIGH STATUS:(MARCH 14 2018)
@@ -36,6 +39,11 @@
 * AS A/AN:USER I WANT TO: Be able to see my past appointments  SO THAT:  I can keep track of previous appointments and book similar in the future                PRIORITY MEDIUM STATUS: DONE (MARCH 20 2018)
 
 * AS A/AN:USER I WANT TO: Be able to log in with Facebook / Google  SO THAT:  I can sign up/ sign in easily               PRIORITY HIGH STATUS: DONE (MARCH 18 2018)
+
+
+**### MILESTONE 5**
+
+***
 
 * AS A/AN:SHOP I WANT TO: Be able to upload a profile picture  SO THAT:  I can have a personalized profile on the platform              PRIORITY HIGH STATUS: DONE (MARCH 20 2018)
 
