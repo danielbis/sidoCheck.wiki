@@ -16,25 +16,40 @@
 
 * AS A/AN:USER I WANT TO: Be able to schedule my appointments on time     SO THAT:  I manage my time efficiently               PRIORITY HIGH STATUS: DONE (FEB 22 2018)
 
-* AS A/AN:USER I WANT TO: Be able to browse appointments available on different days using a friendly interface    SO THAT:  I can plan my visit ahead.               PRIORITY HIGH STATUS: DONE (FEB 24 2018)
+* AS A/AN:SHOP I WANT TO: Be able to register my services and assign them to employees        SO THAT:  I can reach a bigger customer base with broader service choice             PRIORITY HIGH STATUS: DONE (FEB 26 2018)
 
-* AS A/AN:SHOP I WANT TO: Be able to register my services         SO THAT:  I can reach a bigger customer base               PRIORITY HIGH STATUS:
-* AS A/AN:SHOP I WANT TO:Have some pictures of my work on my profile page         SO THAT:  Customers can see some of my work done               PRIORITY HIGH STATUS:
+* AS A/AN:SHOP I WANT TO:Have some pictures of my work on my profile page         SO THAT:  Customers can see some of my work done               PRIORITY LOW STATUS: TO DO
  
 
 **### MILESTONE 4**
-AS A/AN:USER I WANT TO:Be able to schedule appointments easily with a calendar format         SO THAT:  I can see all the available dates on in one page               PRIORITY HIGH STATUS:DONE (MARCH 14 2018) 
-* AS A/AN:SHOP I WANT TO: See workload for the day             SO THAT:  I can plan accordingly                PRIORITY HIGH STATUS:(MARCH 18 2018)
-* AS A/AN:USER I WANT TO: View profile of all shops available   SO THAT:  I can make a better decision on my service provider                PRIORITY HIGH STATUS:(MARCH 14 2018)
-* AS A/AN:USER I WANT TO: Be able to choose a particular employee in a shop  SO THAT:  I can make sure it's the service provider I prefer                PRIORITY HIGH STATUS:(MARCH 14 2018)
+* AS A/AN:USER I WANT TO: Be able to browse appointments available on different days using a friendly interface    SO THAT:  I can plan my visit ahead.               PRIORITY HIGH STATUS: DONE (MARCH 13 2018)
+
 * AS A/AN:USER I WANT TO: Be able to choose a particular service from my preferred employee  SO THAT:  I can make sure it's the service I want               PRIORITY HIGH STATUS:(MARCH 14 2018)
-* AS A/AN:USER I WANT TO: Be able to choose a time, book it and get a confirmation  SO THAT:  I can get my service                PRIORITY HIGH STATUS:(MARCH 18 2018)
+
+* AS A/AN:SHOP I WANT TO: See workload for the day             SO THAT:  I can plan accordingly                PRIORITY HIGH STATUS: DONE (MARCH 18 2018)
+
+
+* AS A/AN:USER I WANT TO: Get a confirmation of an appointment after I book it SO THAT: Be sure that my appointment is reserved                PRIORITY HIGH STATUS: DONE(MARCH 18 2018)
+
 * AS A/AN:USER I WANT TO: Be able to see my upcoming appointments on my profile  SO THAT:  I can plan accordingly               PRIORITY HIGH STATUS:(MARCH 18 2018)
-* AS A/AN:USER I WANT TO: Be able to see my past appointments  SO THAT:  I can keep track of previous appointments                PRIORITY HIGH STATUS:(MARCH 18 2018)
-* AS A/AN:USER I WANT TO: Be able to log in with Facebook / Google  SO THAT:  I can sign up/ sign in easily               PRIORITY HIGH STATUS:(MARCH 18 2018)
 
+* AS A/AN:USER I WANT TO: Be able to see my past appointments  SO THAT:  I can keep track of previous appointments and book similar in the future                PRIORITY MEDIUM STATUS: DONE (MARCH 20 2018)
 
+* AS A/AN:USER I WANT TO: Be able to log in with Facebook / Google  SO THAT:  I can sign up/ sign in easily               PRIORITY HIGH STATUS: DONE (MARCH 18 2018)
 
+* AS A/AN:SHOP I WANT TO: Be able to upload a profile picture  SO THAT:  I can have a personalized profile on the platform              PRIORITY HIGH STATUS: DONE (MARCH 20 2018)
+
+* AS A/AN:SHOP I WANT TO: Be able to upload a profile picture for my employees SO THAT:  They can have personalized profiles on the platform              PRIORITY HIGH STATUS: DONE (MARCH 20 2018)
+
+* AS A/AN:USER I WANT TO: Be able to edit my profile  SO THAT:  I can keep my information up to date               PRIORITY HIGH STATUS: DONE (MARCH 22 2018)
+
+* AS A/AN:SHOP I WANT TO: Be able to edit my profile  SO THAT:  I can keep my information up to date               PRIORITY HIGH STATUS: DONE (MARCH 22 2018)
+
+* AS A/AN:SHOP I WANT TO: Be able to edit my employees SO THAT:  I can their profiles up to date or remove their profiles if necessary              PRIORITY HIGH STATUS: DONE (MARCH 23 2018)
+
+* AS A/AN:SHOP I WANT TO: Be able to change my profile picture SO THAT:  I can keep the profile up to date               PRIORITY HIGH STATUS: DONE (MARCH 24 2018)
+
+* AS A/AN:SHOP I WANT TO: Be able see a schedule for different days using a simple calendar widget SO THAT:  I can plan and distribute resources accordingly              PRIORITY HIGH STATUS: DONE (APRIL 1 2018)
 
 
 
