@@ -51,13 +51,15 @@
 
 * AS A/AN:SHOP I WANT TO: Be able schedule appointment for different days using a simple calendar widget SO THAT:  I can book appointments for customers who call or stop by the shop              PRIORITY HIGH STATUS: DONE (MARCH 26 2018)
 
-* AS A/AN:SHOP I WANT TO: Be able schedule an appointment for the closest available time slot SO THAT:  I can book appointments for customers just walk in the store              PRIORITY HIGH STATUS: DONE (MARCH 27 2018)
+* AS A/AN:SHOP I WANT TO: Be able schedule an appointment for the closest available time slot SO THAT:  I can book appointments for customers just walk in the store              PRIORITY MEDIUM STATUS: DONE (MARCH 27 2018)
 
 * AS A/AN:SHOP I WANT TO: Be able see a schedule for different days using a simple calendar widget SO THAT:  I can plan and distribute resources accordingly              PRIORITY HIGH STATUS: DONE (APRIL 1 2018)
 
+* AS A/AN:SHOP I WANT TO: Be able see a schedule for different days using a simple calendar widget SO THAT:  I can plan and distribute resources accordingly              PRIORITY HIGH STATUS: DONE (APRIL 1 2018)
 
+* AS A/AN:USER I WANT TO: Be able to book a next available slot open in the shop of my choice  SO THAT:  I can get the service I want as soon as possible               PRIORITY HIGH STATUS: DONE (APRIL 2 2018)
 
-
+* AS A/AN:SHOP I WANT TO: Be able browse employee working hours for a given day and change them if necessary  SO THAT:  I can plan ahaed and distribute resources accordingly              PRIORITY HIGH STATUS: DONE (APRIL 3 2018)
 
 
        
