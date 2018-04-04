@@ -49,6 +49,10 @@
 
 * AS A/AN:SHOP I WANT TO: Be able to change my profile picture SO THAT:  I can keep the profile up to date               PRIORITY HIGH STATUS: DONE (MARCH 24 2018)
 
+* AS A/AN:SHOP I WANT TO: Be able schedule appointment for different days using a simple calendar widget SO THAT:  I can book appointments for customers who call or stop by the shop              PRIORITY HIGH STATUS: DONE (MARCH 26 2018)
+
+* AS A/AN:SHOP I WANT TO: Be able schedule an appointment for the closest available time slot SO THAT:  I can book appointments for customers just walk in the store              PRIORITY HIGH STATUS: DONE (MARCH 27 2018)
+
 * AS A/AN:SHOP I WANT TO: Be able see a schedule for different days using a simple calendar widget SO THAT:  I can plan and distribute resources accordingly              PRIORITY HIGH STATUS: DONE (APRIL 1 2018)
 
 
