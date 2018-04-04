@@ -1,19 +1,24 @@
 *AS A/AN **          I WANT TO                       **   SO THAT               **    PRIORITY               **   STATUS  **
 ----------------------------------------------------------------------------------------------------------------------------
 * AS A/AN:USER I WANT TO:Login/Sign up to my account            SO THAT:Schedule appointments      PRIORITY HIGH STATUS:DONE(FEB 10 2018)
+
 * AS A/AN:SHOP I WANT TO:Login/Sign up to my account            SO THAT: View my work load         PRIORITY HIGH STATUS:DONE(FEB 10 2018)
+
 * AS A/AN:SHOP I WANT TO: Log out of account                    SO THAT:  Log out                  PRIORITY HIGH  STATUS DONE (FEB 15 2018)
+
 * AS A/AN:USER I WANT TO: Log out of account                    SO THAT:  Log out                  PRIORITY HIGH STATUS:DONE (FEB 15 2018)
-* AS A/AN:SHOP EMPLOYEE I WANT TO: Schedule my working hours             SO THAT:  Users can choose from my available hours                 PRIORITY HIGH STATUS:DONE (FEB 15 2018)
 
-* AS A/AN:SHOP I WANT TO: Describe my shop on my page in a semi-structured way.That is I can fill in predefined fields,and also have room for free-text fields        SO THAT: My customers can get to know what services I offer
- PRIORITY HIGH STATUS:
+* AS A/AN: SHOP/EMPLOYEE I WANT TO: Schedule my working hours             SO THAT:  Users can choose from my available hours                 PRIORITY HIGH STATUS:DONE (FEB 15 2018)
 
-* AS A/AN:USER I WANT TO: Search for profiles based on a few fields like location,name etc  SO THAT:  I can narrow my search                 PRIORITY HIGH STATUS:MEDIUM
+* AS A/AN: USER I WANT TO: Browse the service providers (shops) available on the platform             SO THAT: I can choose the provider meeting my criteria PRIORITY: HIGH STATUS DONE: (FEB 17 2018)
 
+* AS A/AN: USER I WANT TO: Browse employees of each shops on the platform             SO THAT: I can choose the employee for my service who meets my criteria PRIORITY: HIGH STATUS DONE: (FEB 17 2018)
 
-* AS A/AN:USER I WANT TO:Be able to schedule my appointments on time     SO THAT:  I don't waste time in the shop               PRIORITY HIGH STATUS:
-* AS A/AN:SHOP I WANT TO:Be able to register my services         SO THAT:  I can reach a bigger customer base               PRIORITY HIGH STATUS:
+* AS A/AN:USER I WANT TO: Be able to schedule my appointments on time     SO THAT:  I manage my time efficiently               PRIORITY HIGH STATUS: DONE (FEB 22 2018)
+
+* AS A/AN:USER I WANT TO: Be able to browse appointments available on different days using a friendly interface    SO THAT:  I can plan my visit ahead.               PRIORITY HIGH STATUS: DONE (FEB 24 2018)
+
+* AS A/AN:SHOP I WANT TO: Be able to register my services         SO THAT:  I can reach a bigger customer base               PRIORITY HIGH STATUS:
 * AS A/AN:SHOP I WANT TO:Have some pictures of my work on my profile page         SO THAT:  Customers can see some of my work done               PRIORITY HIGH STATUS:
  
 
