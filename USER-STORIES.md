@@ -72,6 +72,7 @@
 
 * AS A/AN:SHOP I WANT TO: Be able browse employee working hours for a given day and change them if necessary  SO THAT:  I can plan ahaed and distribute resources accordingly              PRIORITY HIGH STATUS: DONE (APRIL 3 2018)
 
+* AS A/AN:SHOP or CUSTOMER I WANT TO: Be able to use the platform on my mobile device       SO THAT:  I can use it anytime and anywhere I am       PRIORITY MEDIUM STATUS: DONE (APRIL 6 2018)
 
        
 
