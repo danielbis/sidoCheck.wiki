@@ -77,6 +77,8 @@
 
 * AS A/AN:SHOP or CUSTOMER I WANT TO: Be able to use the platform on my mobile device       SO THAT:  I can use it anytime and everywhere       PRIORITY MEDIUM STATUS: DONE (APRIL 6 2018)
 
+* AS A/AN:SHOP/USER I WANT TO: Be able to reset my password SO THAT: I can still access my account when I forget my password PRIORITY MEDIUM STATUS: DONE (APRIL 7 2018)
+
        
 
 
